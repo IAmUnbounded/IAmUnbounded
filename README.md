@@ -6,6 +6,7 @@ I build open-source tools for AI agents, developer workflows, and local-first so
 
 | Project | What it does |
 | --- | --- |
+| [Shed](https://shed-sigma.vercel.app) | Puts the coding agents on your Mac in your pocket: message Claude Code or Codex from your phone, watch the real terminal, approve with a tap. |
 | [DevContext](https://github.com/IAmUnbounded/devctx) | Carries coding context across agents, editors, sessions, and teammates. |
 | [Agentvis](https://github.com/IAmUnbounded/Agentvis) | Shows agent usage, cost, code impact, and workflow data from local transcripts. |
 | [save-token-jev](https://github.com/IAmUnbounded/save-token-jev-clean) | Compacts coding-agent context while preserving the conversations and tool results that matter. |
@@ -16,6 +17,7 @@ I build open-source tools for AI agents, developer workflows, and local-first so
 
 ### Agents and developer tools
 
+- **[Shed](https://shed-sigma.vercel.app)** — message the Claude Code, Codex, Gemini, OpenCode and Pi sessions on your Mac from your phone; they keep running in real Terminal windows, with live status and one-tap approvals. Powered by the local [Laya](https://github.com/NandhaKishorM/laya) decision model.
 - **[DevContext](https://github.com/IAmUnbounded/devctx)** — persistent coding context across tools and sessions.
 - **[Agentvis](https://github.com/IAmUnbounded/Agentvis)** — a local dashboard for agent cost, performance, and code impact.
 - **[save-token-jev](https://github.com/IAmUnbounded/save-token-jev-clean)** — context compaction guided by which tool calls still matter.
